@@ -1,0 +1,1 @@
+{"name":"Local: D","url":"d:\\CSE\\DSA\\Segment_tree\\D. Xenia and Bit Operations.cpp","tests":[{"id":1796876737308,"input":"2 4\n1 6 3 5\n1 4\n3 4\n1 2\n1 2\n","output":"1\n3\n3\n3\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\CSE\\DSA\\Segment_tree\\D. Xenia and Bit Operations.cpp","group":"local","local":true}
